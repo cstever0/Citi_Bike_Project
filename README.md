@@ -145,14 +145,14 @@ The notebook has an optional Folium/CARTO map section. If you wish to use CARTO 
 
 ```dotenv
 CARTO_API_KEY=YOUR_OWN_KEY_HERE
-CARTO_URL=YOUR_OWN_CARTO_URL_HERE
 ```
 
 **Security warning:** Before publishing or rerunning a shared notebook, inspect the existing map cell and replace any **hard-coded key in the tile URL** with a value read from `CARTO_API_KEY`. A safe construction pattern is:
 
 ```python
 CARTO_TILE_URL = (
-    os.getenv("CARTO_URL")
+    f"https://basemaps.cartocdn.com/rastertiles/voyager/"
+    f"{{z}}/{{x}}/{{y}}.png?key={CARTO_API_KEY}"
 ) if CARTO_API_KEY else None
 ```
 
