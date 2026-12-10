@@ -1,8 +1,8 @@
 # Citi Bike Demand Forecasting and Station Rebalancing
 
-**Principles of Data Science — Final Project**  
-**Team members:** Rand Brown and Cory Stever  
-**Study period:** April 1–July 31, 2025  
+**Principles of Data Science — Final Project**
+**Team members:** Rand Brown and Cory Stever
+**Study period:** April 1–July 31, 2025
 **Study area:** 100 high-activity New York City Citi Bike stations, selected using April–May departures only.
 
 ## Project overview
@@ -162,7 +162,8 @@ Place the final notebook in `notebooks/` if it is not already there.
 The final notebook needs the following Python packages, including a Parquet engine. LightGBM is not required. Because the repository's current `requirements.txt` was not supplied for inspection, the following standalone command does not depend on that file:
 
 ```bash
-python -m pip install numpy pandas pyarrow matplotlib seaborn scikit-learn joblib folium python-dotenv ipython ipykernel jupyterlab
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 python -m ipykernel install --user --name citibike-project --display-name "Python (Citi Bike Project)"
 python -m pip check
 ```
@@ -318,26 +319,6 @@ Use identical source data and compatible dependency versions. Minor numerical di
 - The simulation covers one historical day and assumes uniform capacity and starting inventory, instantaneous transfers, departures before arrivals, no truck routing or labor costs, and limited coverage of flows outside the selected stations.
 - Forecast accuracy and operational performance are distinct objectives. The final summary selects winners separately; the map remains a seasonal reference demonstration.
 - Map error scales based on June MAE are not calibrated prediction intervals.
-
-## GitHub publication checklist
-
-Keep local secrets and bulky generated artifacts out of version control. Suggested `.gitignore` entries:
-
-```gitignore
-.venv/
-.env
-.env.*
-!.env.example
-.ipynb_checkpoints/
-__pycache__/
-data/archives/
-data/raw/
-data/processed/
-results/models/
-results/figures/*.html
-```
-
-Consider publishing non-sensitive evaluation CSV/JSON files and the five final PNG figures as evidence. Review notebook source and saved outputs for embedded credentials, especially map HTML. Clear credential-bearing outputs before publishing. Check `git status --short` and `git ls-files`; ignoring a file does not remove it from prior commits.
 
 ## Data attribution
 
