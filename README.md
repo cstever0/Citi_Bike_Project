@@ -328,3 +328,7 @@ Use identical source data and compatible dependency versions. Minor numerical di
 ## Conclusion
 
 This project demonstrates an end-to-end reproducible workflow using real bicycle-sharing trip records, historical forecasting baselines, feature-engineered Random Forest regression, systematic hyperparameter optimization and operational simulation. The selected Random Forest achieves the strongest individual arrival and departure forecasts in the recorded July comparison, while the Hour-of-Week Average achieves the strongest net-flow forecasting and simulated rebalancing outcomes. The findings support objective-specific model selection rather than assuming greater model complexity always yields better operational decisions. Independent future evaluation and real inventory, capacity and transfer data are needed for stronger deployment conclusions.
+
+## Demo Video
+
+https://www.loom.com/share/350237d7ee3347bf892d890075050962
